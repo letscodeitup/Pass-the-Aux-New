@@ -4,6 +4,13 @@ A real-time party jukebox. Start a party, share the QR code or link, and everyon
 
 **Live demo:** https://pass-the-aux.onrender.com
 
+## Explore the code
+
+Curious how it works? Check out the codebase on the project repo:
+**https://github.com/iashutoshrana/Pass-the-Aux**
+
+Feel free to browse the [commit history](https://github.com/iashutoshrana/Pass-the-Aux/commits/main) to see how the project came together.
+
 > The server runs on a free Render plan and sleeps when idle, so the first load can take up to a minute.
 
 ## Features
