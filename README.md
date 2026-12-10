@@ -3,6 +3,7 @@
 A real-time party jukebox. Start a party, share the QR code or link, and everyone adds songs from their own phone. The crowd votes the queue into order, and the video plays in sync on every device.
 
 **Live demo:** https://pass-the-aux.onrender.com
+> The server runs on a free Render plan and sleeps when idle, so the first load can take up to a minute.
 
 ## Explore the code
 
@@ -11,7 +12,7 @@ Curious how it works? Check out the codebase on the project repo:
 
 Feel free to browse the [commit history](https://github.com/iashutoshrana/Pass-the-Aux/commits/main) to see how the project came together.
 
-> The server runs on a free Render plan and sleeps when idle, so the first load can take up to a minute.
+
 
 ## Features
 
